@@ -1,2 +1,4 @@
 mergeTargets:
   - uat
+targetUsername: test-4oem6fu1nhbb@example.com
+instanceUrl: https://power-efficiency-5457-dev-ed.scratch.my.salesforce.com
