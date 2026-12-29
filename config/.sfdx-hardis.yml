@@ -1,0 +1,10 @@
+projectName: sfdx-hardis-devorgs-e2e
+developmentBranch: integration
+availableTargetBranches:
+  - integration
+  - uat
+testLevel: NoTestRun
+useDeltaDeployment: true
+devOrgsTags:
+  - agentforce
+  - qa
